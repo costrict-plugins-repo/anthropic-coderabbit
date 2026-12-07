@@ -1,0 +1,53 @@
+{
+  "skills": [
+    {
+      "name": "coderabbit-autofix",
+      "version": "sha256-21e67ccafb74683e2a80bef638677d6721e25ea383434ccee3ef30a46ab97788",
+      "files": [
+        "SKILL.md",
+        "references/antigravity-sandbox.md",
+        "references/auth-recovery.md",
+        "references/cli-workflows.md",
+        "references/fixes.md",
+        "references/pr-feedback.md"
+      ]
+    },
+    {
+      "name": "coderabbit-config",
+      "version": "sha256-aebb8ecd3a89f5126e9750c30f7315ff6a18f60b1a622122abca9f3203c41e10",
+      "files": [
+        "SKILL.md",
+        "references/antigravity-sandbox.md",
+        "references/auth-recovery.md",
+        "references/connection.md",
+        "references/local-review-card.md",
+        "references/repository-config.md",
+        "references/settings-schema.md"
+      ]
+    },
+    {
+      "name": "coderabbit-review",
+      "version": "sha256-4f633103a6e245df378769d6d57d740dcbb1b7c1516ce4dff51047b1f5a81c89",
+      "files": [
+        "SKILL.md",
+        "references/antigravity-sandbox.md",
+        "references/auth-recovery.md",
+        "references/cli-workflows.md",
+        "references/fixes.md",
+        "references/local-review-card.md",
+        "references/local-review.md",
+        "references/pr-feedback.md"
+      ]
+    },
+    {
+      "name": "coderabbit-secure",
+      "version": "sha256-9bece2a1dec399fcdf37751c8ddacf91d80ea0fe0bd3c89b255def55889732a8",
+      "files": [
+        "SKILL.md",
+        "references/capabilities.md",
+        "references/findings.md",
+        "references/scans.md"
+      ]
+    }
+  ]
+}
